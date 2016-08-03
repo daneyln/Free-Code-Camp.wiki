@@ -8,8 +8,11 @@ Why have I finally decided to put it in public? Well... after so much thought...
 
 Feel free to contact me and Happy coding!
 
+
 ![Daney Lui](E:\快盘\Person\M\photos\Daney1.jpg)
 
 Daney
+
 daneylui.com
+
 <a href="mailto:daney@daneylui.com">Email</a>
